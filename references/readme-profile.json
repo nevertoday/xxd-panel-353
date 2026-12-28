@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 353｜Stippled Light Cone: keeps the photo and turns its subject into a full-page plate from an old scientific atlas — a near-ink dark ground pressed from the photo's darkest colour, a huge triangular cone of light built only from countless fine stippled dots rising point-up from a low horizon and fading as it climbs, the subject shrunk to a small dark silhouette of parallel wood-engraving lines at the cone's foot, just one dark and one cream light colour, and a figure number plus one-line caption in small classical serif centred along the bottom; any Chinese is Simplified. Scenes are reduced to one element. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-353 or asks for a stippled wood-engraving plate, a light-cone night print or a scientific atlas illustration from a photo.",
-  "short_description": "点描光锥：把照片主体压成光锥脚下的刻线小剪影，头顶升起一束点描的巨大三角光",
+  "short_description": "墨底白光锥·木口版画·古天文星图：把照片主体压成光锥脚下的刻线小剪影，头顶升起一束点描的巨大三角光",
   "zh-CN": {
-    "name": "点描光锥",
+    "name": "墨底白光锥·木口版画·古天文星图",
+    "old_name": "点描光锥",
+    "open": "像翻开一页旧天文图鉴，白昼与黄昏落进深夜。低矮剪影的背后，升起细点堆出的大光锥。",
+    "points": [
+      {
+        "title": "小民房也有了科学图号",
+        "text": "草坡小房子那张，黄绿草坡沉进墨黑，屋后升起奶白光锥。底边还把门牌 621 写成了 Fig. 621。寻常民房撞上隆重天象和图号，庄重又荒诞。",
+        "sample": "sample-02.png"
+      },
+      {
+        "title": "关掉引擎，水还在晃",
+        "text": "湖面小船那张，船停住了，水面却没静下来。原图倒影平得像镜子，换成刻线后被亮线横着切碎。这排碎亮断续铺开，船底看着像波纹还在荡。",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "这束光没有边线，全靠点的疏密：中间密，越往两边越稀，最后散进黑里。所以它像在发亮，不像一块白三角。写提示词时记得带上「边缘柔和地散开」。画圣诞树也行，光从树后头升起来。",
+    "trick_prompt": "单色木口版画，深暗墨底，中央升起细密奶白点描光锥、边缘散开，尖顶留一亮点；主体缩小，用平行细刻线排成剪影。",
+    "when": "主体清楚、背景不太挤的户外照：孤树、小船、雪地木屋，或田间小鹿。",
     "tagline": "把照片主体压成地上的刻线小剪影，头顶升起一束巨大的点描光锥。",
     "look": "画面像科学图鉴里一整页木口版画。照片最深的颜色被压到接近墨色铺满底，一束巨大的三角形光锥从低矮的地平线正中升起，尖顶朝上，全由无数细密的亮点聚成，下宽上窄、越往上越淡，边缘柔和散开。主体缩成光锥脚下一侧一小块深色剪影，用一道道平行细刻线排出，只在朝光的一侧留几道亮线，暗底里还横着几道长长的细刻线。全画只有一种暗色和一种略带奶色的浅色，尖顶旁另有一个很小的亮点。底边居中一行细小的古典衬线字：一个图号加一行图注，像图鉴作者平静记下的一件奇事。",
     "traits": [
